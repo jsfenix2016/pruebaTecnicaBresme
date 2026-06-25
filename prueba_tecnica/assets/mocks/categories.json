@@ -1,0 +1,26 @@
+[
+    {
+        "Código": "09",
+        "Descripción": "Electricidad"
+    },
+    {
+        "Código": "10",
+        "Descripción": "Herramienta"
+    },
+    {
+        "Código": "11",
+        "Descripción": "Maquinaria"
+    },
+    {
+        "Código": "15",
+        "Descripción": "Fontanería"
+    },
+    {
+        "Código": "16",
+        "Descripción": "Calefacción y climatización"
+    },
+    {
+        "Código": "22",
+        "Descripción": "Automóvil"
+    }
+]

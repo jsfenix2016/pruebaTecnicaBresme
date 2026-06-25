@@ -1,0 +1,37 @@
+[
+    {
+        "Código": "100701",
+        "Descripción": "Bolsas y cajas herramientas",
+        "Cód. categoría producto": "10"
+    },
+    {
+        "Código": "110113",
+        "Descripción": "Portabrocas/llaves y accesorios",
+        "Cód. categoría producto": "11"
+    },
+    {
+        "Código": "110110",
+        "Descripción": "Discos diamante",
+        "Cód. categoría producto": "11"
+    },
+    {
+        "Código": "110101",
+        "Descripción": "Puntas atornillar y accesorios",
+        "Cód. categoría producto": "11"
+    },
+    {
+        "Código": "151404",
+        "Descripción": "Bombas sumergibles",
+        "Cód. categoría producto": "15"
+    },
+    {
+        "Código": "2204",
+        "Descripción": "Accesorios automóvil",
+        "Cód. categoría producto": "22"
+    },
+    {
+        "Código": "0911",
+        "Descripción": "Proyectores",
+        "Cód. categoría producto": "09"
+    }
+]
